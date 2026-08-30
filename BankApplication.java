@@ -34,6 +34,7 @@ public class BankApplication {
         } else {
             System.out.println("Minimum balance is not maintained.");
         }
+        System.out.println("Partho");
 
     }
 }
